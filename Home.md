@@ -1,6 +1,7 @@
 
 Проект компилируется в ArduinoIDE для Arduino NANO.<br>
-Прошивка выполняется командой: avrdude -B 125kHz -p m328p -c usbasp  -U flash:w:./file.hex:i -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m<br>
+Прошивка выполняется командой:<br>
+avrdude -B 125kHz -p m328p -c usbasp  -U flash:w:./file.hex:i -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m<br>
 <br>
 SS_SPI W5500 подключен к D6<br>
 RESET W5500 подключен к A4<br>
