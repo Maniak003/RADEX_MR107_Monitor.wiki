@@ -1,5 +1,6 @@
 
-Проект компилируется в ArduinoIDE для Arduino NANO.<br>
+Проект компилируется в ArduinoIDE для MiniCore.<br>
+Board manager URL: https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
 Прошивка выполняется командой:<br>
 avrdude -B 125kHz -p m328p -c usbasp  -U flash:w:./file.hex:i -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m<br>
 <br>
