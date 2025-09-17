@@ -1,7 +1,7 @@
 Контроллер содержит настройки в EEPROM. При старте считывает и использует для передачи данных в Zabbix.
 В мониторинг передаются четыре параметра во Float формате.
 1. #define ZABBRADONKEY "rad"
-2. #define ZABBTEMPERATUREKEY "tem"
+2. #define ZABBTEMPERATUREKEY "tem" если BMP280 то #define ZABBTEMPBMP280EKEY "Tp"
 3. #define ZABBHUMMIDITYKEY "hum"
 4. #define ZABBPRESSUREKEY "pres"
 
